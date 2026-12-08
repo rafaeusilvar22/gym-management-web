@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+
+/* Cores da marca usadas pelo menu lateral. A área da academia sobrescreve
+   estes valores com a cor primária dela (ver shared/lib/theme.ts). */
+:root {
+  --brand: #3b82f6;
+  --brand-foreground: #ffffff;
+  --brand-soft: #eff6ff;
+  --brand-soft-foreground: #1d4ed8;
+}
